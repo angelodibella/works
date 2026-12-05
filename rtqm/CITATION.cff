@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when using these calculations."
+title: "Reproduction code for Response theory of quantum memory"
+type: software
+authors:
+  - name: "RTQM collaboration"
+preferred-citation:
+  type: unpublished
+  title: "Response theory of quantum memory"
+  authors:
+    - family-names: "Di Bella"
+      given-names: "Angelo"
+      orcid: "https://orcid.org/0009-0005-5593-2993"
+    - family-names: "Clark"
+      given-names: "Josh"
+      orcid: "https://orcid.org/0009-0003-5986-8445"
+    - family-names: "Alaman"
+      given-names: "Ian"
+      orcid: "https://orcid.org/0009-0000-1447-3632"
