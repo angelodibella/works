@@ -1,9 +1,14 @@
 cff-version: 1.2.0
 message: "Please cite the accompanying manuscript when using these calculations."
-title: "Reproduction code for Response theory of quantum memory"
+title: "Reproduction code and data for Response theory of quantum memory"
+version: "1.0.0"
+doi: "10.5281/zenodo.24852640"
 type: software
 authors:
-  - name: "RTQM collaboration"
+  - family-names: "Di Bella"
+    given-names: "Angelo"
+    affiliation: "Qubitera"
+    orcid: "https://orcid.org/0009-0005-5593-2993"
 preferred-citation:
   type: unpublished
   title: "Response theory of quantum memory"
